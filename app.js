@@ -4,7 +4,7 @@
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var MON = MONTHS.map(function (m) { return m.slice(0, 3); });
   var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var state = { q: '', view: 'quarters', hideTba: false };
+  var state = { q: 0, c: '', text: '', hideTba: false };
   var data, fieldOf = {};
 
   function store(k, v) { try { localStorage.setItem('cc.' + k, JSON.stringify(v)); } catch (e) { /* no storage */ } }
@@ -28,9 +28,11 @@
   function venue(c) { return c.venue || (c.status === 'tba' ? 'Venue TBA' : 'Venue TBA'); }
 
   function visible() {
-    var q = state.q.trim().toLowerCase();
+    var q = state.text.trim().toLowerCase();
     return data.conferences.filter(function (c) {
       if (state.hideTba && c.status === 'tba') return false;
+      if (state.q && quarterOf(c) !== state.q) return false;
+      if (state.c && (state.c === 'TBA' ? c.continent !== '' : c.continent !== state.c)) return false;
       if (!q) return true;
       return (c.id + ' ' + c.name + ' ' + c.venue + ' ' + c.country + ' ' + c.continent).toLowerCase().indexOf(q) >= 0;
     });
@@ -62,34 +64,49 @@
   }
 
   var QUARTERS = ['Q1 · January–March', 'Q2 · April–June', 'Q3 · July–September', 'Q4 · October–December'];
-
-  function renderQuarters(list) {
-    var box = document.getElementById('view-quarters');
-    box.textContent = '';
-    QUARTERS.forEach(function (title, q) {
-      box.appendChild(card(title + ' ' + data.year, list.filter(function (c) { return Math.floor((c.month - 1) / 3) === q; }), true));
-    });
-  }
-
-  function renderContinents(list) {
-    var box = document.getElementById('view-continents');
-    box.textContent = '';
-    var order = data.continents.concat(['']);
-    order.forEach(function (k) {
-      var items = list.filter(function (c) { return (c.continent || '') === k; });
-      if (items.length) box.appendChild(card(k || 'Venue TBA', items, true));
-    });
-    if (!list.length) box.appendChild(el('p', { class: 'empty' }, 'Nothing matches the search.'));
-  }
+  function quarterOf(c) { return Math.floor((c.month - 1) / 3) + 1; }
 
   function render() {
     var list = visible();
     var dated = list.filter(function (c) { return c.status !== 'tba'; }).length;
     document.getElementById('count').textContent = list.length + ' of ' + data.conferences.length + ' conferences shown, ' + dated + ' with announced dates.';
-    document.getElementById('view-quarters').hidden = state.view !== 'quarters';
-    document.getElementById('view-continents').hidden = state.view !== 'continents';
-    if (state.view === 'continents') renderContinents(list); else renderQuarters(list);
-    document.querySelectorAll('.seg-btn').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === state.view)); });
+    var box = document.getElementById('cards');
+    box.textContent = '';
+    if (state.q) {
+      // one quarter picked: split it by continent
+      box.className = 'months';
+      data.continents.concat(['']).forEach(function (k) {
+        var items = list.filter(function (c) { return (c.continent || '') === k; });
+        if (items.length) box.appendChild(card((k || 'Venue TBA') + ' · ' + QUARTERS[state.q - 1].split(' · ')[0], items, true));
+      });
+    } else {
+      box.className = 'months quarters';
+      QUARTERS.forEach(function (title, i) {
+        box.appendChild(card(title + ' ' + data.year, list.filter(function (c) { return quarterOf(c) === i + 1; }), true));
+      });
+    }
+    if (!list.length && state.q) box.appendChild(el('p', { class: 'empty' }, 'Nothing matches.'));
+    document.querySelectorAll('#pick-q button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(state.q || ''))); });
+    document.querySelectorAll('#pick-c button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.c)); });
+    var h = [];
+    if (state.q) h.push('q=' + state.q);
+    if (state.c) h.push('c=' + encodeURIComponent(state.c));
+    history.replaceState(null, '', h.length ? '#' + h.join('&') : location.pathname + location.search);
+  }
+
+  function picks() {
+    function add(boxId, label, v, onClick) {
+      var b = el('button', { type: 'button', class: 'seg-btn', 'data-v': v }, label);
+      b.addEventListener('click', onClick);
+      document.getElementById(boxId).appendChild(b);
+    }
+    add('pick-q', 'All', '', function () { state.q = 0; render(); });
+    [1, 2, 3, 4].forEach(function (q) { add('pick-q', 'Q' + q, String(q), function () { state.q = q; render(); }); });
+    add('pick-c', 'All', '', function () { state.c = ''; render(); });
+    data.continents.forEach(function (k) {
+      if (data.conferences.some(function (c) { return c.continent === k; })) add('pick-c', k, k, function () { state.c = k; render(); });
+    });
+    add('pick-c', 'Venue TBA', 'TBA', function () { state.c = 'TBA'; render(); });
   }
 
   function ics() {
@@ -113,10 +130,10 @@
   function init(d) {
     data = d;
     d.fields.forEach(function (f) { fieldOf[f.key] = f; });
-    state.view = recall('view2', 'quarters');
-    var hv = location.hash.slice(1);
-    if (['quarters', 'continents'].indexOf(hv) >= 0) state.view = hv;
-    if (['quarters', 'continents'].indexOf(state.view) < 0) state.view = 'quarters';
+    var hp = {};
+    location.hash.slice(1).split('&').forEach(function (kv) { var p = kv.split('='); if (p[1]) hp[p[0]] = decodeURIComponent(p[1]); });
+    if (/^[1-4]$/.test(hp.q || '')) state.q = +hp.q;
+    if (hp.c && (hp.c === 'TBA' || d.continents.indexOf(hp.c) >= 0)) state.c = hp.c;
     state.hideTba = recall('hideTba', false);
     var n = d.conferences.length, dated = d.conferences.filter(function (c) { return c.status !== 'tba'; }).length;
     var lede = document.getElementById('lede');
@@ -127,10 +144,8 @@
     var hide = document.getElementById('hide-tba');
     hide.checked = state.hideTba;
     hide.addEventListener('change', function () { state.hideTba = hide.checked; store('hideTba', state.hideTba); render(); });
-    document.getElementById('q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
-    document.querySelectorAll('.seg-btn').forEach(function (b) {
-      b.addEventListener('click', function () { state.view = b.dataset.view; store('view2', state.view); history.replaceState(null, '', '#' + state.view); render(); });
-    });
+    document.getElementById('q').addEventListener('input', function (e) { state.text = e.target.value; render(); });
+    picks();
     document.getElementById('ics').addEventListener('click', ics);
     render();
   }

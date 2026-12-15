@@ -123,3 +123,7 @@ tr.tba td { color: var(--muted); }
 .foot { color: var(--muted); font-size: 13px; padding-top: 8px; padding-bottom: 40px; }
 .foot p { margin: 6px 0; max-width: 90ch; }
 .months.quarters { grid-template-columns: repeat(auto-fill, minmax(min(520px, 100%), 1fr)); }
+.picks { display: flex; align-items: center; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.pick-label { width: 78px; font-size: 12.5px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+.picks .seg { flex-wrap: wrap; }
+.picks .seg-btn { border-left: 1px solid var(--rule); margin-left: -1px; }

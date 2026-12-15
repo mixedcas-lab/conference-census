@@ -24,18 +24,15 @@
       <label class="search"><span class="sr">Search</span>
         <input type="search" id="q" placeholder="Search acronym, name or city" autocomplete="off">
       </label>
-      <div class="seg" role="group" aria-label="View">
-        <button type="button" class="seg-btn" data-view="quarters" aria-pressed="true">Quarters</button>
-        <button type="button" class="seg-btn" data-view="continents" aria-pressed="false">Continents</button>
-      </div>
       <label class="check"><input type="checkbox" id="hide-tba"> Hide TBA</label>
       <button type="button" class="btn" id="ics" title="Download the conferences shown (with dates) as a calendar file">Download .ics</button>
     </div>
+    <div class="picks"><span class="pick-label">Quarter</span><div class="seg" id="pick-q" role="group" aria-label="Quarter"></div></div>
+    <div class="picks"><span class="pick-label">Continent</span><div class="seg" id="pick-c" role="group" aria-label="Continent"></div></div>
     <p class="count" id="count" aria-live="polite"></p>
   </section>
 
-  <section id="view-quarters" class="months quarters" aria-label="Conferences by quarter"></section>
-  <section id="view-continents" class="months" aria-label="Conferences by continent" hidden></section>
+  <section id="cards" class="months quarters" aria-label="Conferences"></section>
 </main>
 
 <footer class="wrap foot">
