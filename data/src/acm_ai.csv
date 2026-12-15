@@ -1,0 +1,41 @@
+id,start,end,month,city_country,status,source_url,group
+SIGMOD,2027-06-13,2027-06-19,6,"Huntington Beach, USA",confirmed,https://2027.sigmodconf.hosting.acm.org/,dbweb
+VLDB,2027-08-23,2027-08-27,8,"Athens, Greece",confirmed,https://www.vldb.org/2027/,dbweb
+SIGIR,2027-07-19,2027-07-24,7,"San Jose, USA",confirmed,https://sigir2027.org,dbweb
+KDD,2027-08-01,2027-08-05,8,"San Jose, USA",confirmed,https://kdd2027.kdd.org,dbweb
+WWW,2027-05-10,2027-05-14,5,"Dublin, Ireland",confirmed,https://www2027.thewebconf.org/,dbweb
+CIKM,2027-11-01,2027-11-05,11,"Sydney, Australia",confirmed,https://cikm2027.org,dbweb
+WSDM,2027-02-15,2027-02-19,2,"Hong Kong, China",confirmed,https://wsdm-conference.org/2027/,dbweb
+RecSys,2027-08-23,2027-08-27,8,"Honolulu, USA",confirmed,https://recsys.acm.org/recsys27/,dbweb
+ACM MM,2027-11-08,2027-11-12,11,"Hong Kong, China",confirmed,https://acmmm.org/,dbweb
+ICML,2027-07-31,2027-08-06,7,"Rio de Janeiro, Brazil",confirmed,https://icml.cc/Conferences/2027/Dates,ai
+NeurIPS,,,12,"TBA (Europe)",tba,https://neurips.cc/Conferences/FutureMeetings,ai
+ICLR,2027-04-26,2027-04-30,4,TBA,confirmed,https://iclr.cc/Conferences/2027/Dates,ai
+AAAI,2027-02-16,2027-02-23,2,"Montreal, Canada",confirmed,https://aaai.org/conference/aaai/aaai-27/,ai
+IJCAI,2027-08-07,2027-08-13,8,"Kyoto, Japan",confirmed,https://www.ijcai.org/future_conferences,ai
+CVPR,2027-06-20,2027-06-24,6,"Seattle, USA",confirmed,https://cvpr.thecvf.com/Conferences/2027/Dates,ai
+ICCV,2027-10-02,2027-10-08,10,"Hong Kong, China",confirmed,https://www.thecvf.com/?cat=2,ai
+ACL,2027-08-17,2027-08-22,8,"Kyoto, Japan",confirmed,https://2027.aclweb.org/,ai
+EMNLP,,,11,"Mexico/C. America (TBA)",tba,https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027,ai
+CHI,2027-05-10,2027-05-14,5,"Pittsburgh, USA",confirmed,https://sigchi.org/events/chi-2027/,hci
+UIST,2027-10-26,2027-10-29,10,"Vienna, Austria",confirmed,https://uist.acm.org/,hci
+CSCW,2027-10-16,2027-10-20,10,"Philadelphia, USA",confirmed,https://cscw.acm.org/2027/,hci
+SIGGRAPH,2027-08-08,2027-08-12,8,"Anaheim, USA",confirmed,https://www.siggraph.org/,hci
+SIGGRAPH Asia,2027-11-30,2027-12-03,11,"Tokyo, Japan",confirmed,https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/,hci
+SIGCOMM,2027-08-08,2027-08-12,8,"Bangkok, Thailand",confirmed,https://conferences.sigcomm.org/sigcomm/2027/,sys
+MobiCom,2027-10-18,2027-10-22,10,"Athens, Greece",confirmed,https://www.sigmobile.org/mobicom/2027,sys
+SenSys,2027-05-17,2027-05-20,5,"Boulder, USA",confirmed,https://sensys.acm.org/2027/,sys
+NSDI,2027-05-11,2027-05-13,5,"Providence, USA",confirmed,https://www.usenix.org/conferences/upcoming,sys
+OSDI,2027-07-07,2027-07-09,7,"Baltimore, USA",confirmed,https://www.usenix.org/conferences/upcoming,sys
+SOSP,,,10,"Vancouver? (TBA)",tba,https://www.sigops.org/newsletter-issue/3952/,sys
+EuroSys,2027-04-19,,4,"Rabat, Morocco",confirmed,https://2027.eurosys.org,sys
+SIGMETRICS,2027-06-07,2027-06-11,6,"Atlanta, USA",confirmed,https://sigmetrics.org/sigmetrics2027/pages/cfp.html,sys
+CCS,2027-10-11,2027-10-15,10,"Atlanta, USA",confirmed,https://www.sigsac.org/ccs/CCS2027/,sys
+IEEE S&P,2027-05-17,2027-05-19,5,"Montreal, Canada",confirmed,https://sp2027.ieee-security.org/,sys
+USENIX Security,2027-08-11,2027-08-13,8,"Denver, USA",confirmed,https://www.usenix.org/conferences/upcoming,sys
+STOC,2027-06-06,2027-06-11,6,"Atlanta, USA",confirmed,https://acm-stoc.org/,theory
+FOCS,,,11,TBA,tba,https://focs.computer.org/,theory
+PLDI,2027-06-05,2027-06-11,6,"Atlanta, USA",confirmed,https://pldi27.sigplan.org/,theory
+POPL,2027-01-10,2027-01-16,1,"Mexico City, Mexico",confirmed,https://popl27.sigplan.org/,theory
+ICSE,2027-04-25,2027-05-01,4,"Dublin, Ireland",confirmed,https://conf.researchr.org/home/icse-2027/,theory
+FSE,2027-07-12,2027-07-16,7,"Shenzhen, China",confirmed,https://conf.researchr.org/home/fse-2027,theory

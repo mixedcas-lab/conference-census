@@ -1,0 +1,44 @@
+id,start,end,month,city_country,status,source_url
+ISSCC,2027-02-14,2027-02-18,2,"San Francisco, USA",confirmed,https://www.isscc.org
+CICC,2027-04-18,2027-04-21,4,"San Diego, USA",confirmed,https://www.ieee-cicc.org
+VLSI,2027-06-20,2027-06-24,6,"Kyoto, Japan",confirmed,curated list
+ESSERC,2027-09-06,2027-09-09,9,"Helsinki, Finland",confirmed,curated list
+A-SSCC,,,11,"Guangzhou, China",tba,user (2026-12-15)
+ISCAS,2027-06-06,2027-06-09,6,"Bordeaux, France",confirmed,https://ieee-cas.org/event/conference/2027-ieee-international-symposium-circuits-and-systems
+ISICAS,2027-10-25,2027-10-27,10,"Athens, Greece",confirmed,curated list
+ISLPED,,,8,TBA,tba,https://islped.org
+RFIC,2027-05-23,2027-05-25,5,"San Antonio, USA",confirmed,curated list
+IMS,2027-05-23,2027-05-28,5,"San Antonio, USA",confirmed,curated list
+IFCS-EFTF,2027-04-04,2027-04-09,4,"Garching (Munich), Germany",confirmed,https://eftf.org/
+APEC,2027-03-07,2027-03-11,3,"New Orleans, USA",confirmed,https://ieee-pels.org/conferences/conference-schedule
+ECCE,2027-09-12,2027-09-16,9,"Providence, USA",confirmed,curated list
+ISPSD,2027-06-13,2027-06-17,6,"Taipei, Taiwan",confirmed,curated list
+COMPEL,2027-06-14,2027-06-17,6,"Austin, USA",confirmed,curated list
+PwrSoC,,,9,TBA,tba,https://psma.com/conferences/PwrSoC
+OFC,2027-03-07,2027-03-11,3,"Los Angeles, USA",confirmed,https://www.ofcconference.org/about/
+ECOC,2027-10-10,2027-10-14,10,"Milan, Italy",confirmed,curated list
+DesignCon,2027-02-02,2027-02-04,2,"Santa Clara, USA",confirmed,https://designcon.com/
+EPEPS,,,10,TBA,tba,http://www.epeps.org/
+HotI,,,8,TBA,tba,https://hoti.org
+DAC,2027-07-11,2027-07-14,7,"San Jose, USA",confirmed,https://dac.com
+ICCAD,,,11,TBA,tba,https://iccad.com
+DATE,2027-03-22,2027-03-24,3,"Dresden, Germany",confirmed,https://www.date-conference.com/call-for-papers
+ASP-DAC,2027-01-25,2027-01-28,1,"Tokyo, Japan",confirmed,https://www.aspdac.com/aspdac2027
+ISPD,2027-03-30,2027-04-02,3,"Taipei, Taiwan",confirmed,https://ispd.cc/
+MLCAD,,,9,TBA,tba,https://mlcad.org
+ISQED,,,4,TBA,tba,https://isqed.org
+SMACD,2027-06-14,2027-06-17,6,"Seville, Spain",confirmed,curated list
+LAD,,,7,TBA,tba,
+GLSVLSI,,,6,TBA,tba,https://glsvlsi.org
+ISCA,2027-06-05,2027-06-09,6,"Atlanta, USA",confirmed,https://iscaconf.org/isca2027/
+MICRO,,,10,TBA,tba,https://www.microarch.org
+HPCA,2027-03-20,2027-03-24,3,"Salt Lake City, USA",confirmed,https://conf.researchr.org/home/hpca-2027/
+ASPLOS,2027-04-11,2027-04-15,4,"Heraklion, Greece",confirmed,https://www.asplos-conference.org/
+MLSys,2027-06-21,2027-06-25,6,"Bellevue, USA",confirmed,https://mlsys.org
+AICAS,2027-09-20,2027-09-22,9,"Hangzhou, China",confirmed,curated list
+Hot Chips,,,8,TBA,tba,https://hotchips.org
+FPGA,2027-03-14,2027-03-16,3,"Seaside, USA",confirmed,https://www.myhuiban.com/conference/336
+COOL Chips,2027-04-14,2027-04-16,4,"Tokyo, Japan",confirmed,curated list
+IMW,2027-05-09,2027-05-12,5,"Monterey, USA",confirmed,curated list
+IEDM,2027-12-04,2027-12-08,12,"San Francisco, USA",confirmed,curated list
+IRPS,2027-03-21,2027-03-25,3,"San Diego, USA",confirmed,https://www.irps.org/future-conferences

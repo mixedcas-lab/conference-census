@@ -1,0 +1,43 @@
+id,start,end,month,city_country,status,source_url,group
+BioCAS,2027-10-14,2027-10-16,10,"Oslo, Norway",confirmed,https://ieee-cas.org/event/conference/2027-ieee-biomedical-circuits-and-systems-conference,circ
+MWSCAS,2027-08-08,2027-08-12,8,"Lafayette, USA",confirmed,https://ieee-cas.org/event/conference/2027-ieee-international-midwest-symposium-circuits-and-systems,circ
+NEWCAS,2027-06-20,2027-06-23,6,"Cork, Ireland",confirmed,https://ieee-cas.org/event/conference/2027-ieee-25th-interregional-newcas-conference,circ
+ICECS,2027-11-14,2027-11-17,11,"Tunis, Tunisia",confirmed,https://ieee-cas.org/event/conference/2027-ieee-34th-international-conference-electronics-circuits-and-systems,circ
+APCCAS,2027-09-22,2027-09-24,9,"Hangzhou, China",confirmed,https://easychair.org/cfp/APCCAS2027,circ
+ISVLSI,,,7,TBA,tba,https://www.ieee-isvlsi.org/,circ
+SOCC,,,9,TBA,tba,https://ieee-socc.org/,circ
+ICCD,,,11,TBA,tba,https://www.iccd-conf.com/,circ
+ITC,2027-10-10,2027-10-15,10,"San Antonio, USA",confirmed,https://itctestweek.org/,circ
+VTS,,,4,TBA,tba,https://www.myhuiban.com/conference/1489,circ
+ETS,,,5,TBA,tba,https://www.myhuiban.com/conference/1485,circ
+DRC,,,6,TBA,tba,https://www.imec-int.com/en/events/drc-2026,circ
+ECTC,2027-06-01,2027-06-04,6,"Aurora (Denver), USA",confirmed,https://ectc.net/,circ
+IEEE SENSORS,2027-10-24,2027-10-27,10,"Sydney, Australia",confirmed,https://ieee-sensorsconference.org/2027,circ
+IUS,2027-09-12,2027-09-15,9,"Singapore",confirmed,https://ieee-ius.org/,circ
+IEEE NANO,2027-06-30,2027-07-02,6,"Messina, Italy",confirmed,https://2027.ieeenano.org/,circ
+INTERMAG,2027-05-10,2027-05-14,5,"Jeju, Korea",confirmed,https://ieeemagnetics.org/conferences/conferences-overview/calendar,circ
+EMC+SIPI,2027-07-12,2027-07-16,7,"Portland, USA",confirmed,https://www.emcs.org/ieee-symposia-schedule.html,circ
+AP-S/URSI,2027-06-20,2027-06-25,6,"Kyoto, Japan",confirmed,https://2027.apsursi.org/,circ
+ICC,2027-05-30,2027-06-03,5,"Washington, DC, USA",confirmed,https://www.comsoc.org/conferences-events/ieee-international-conference-communications-2027,comm
+GLOBECOM,2027-12-12,2027-12-16,12,"Sydney, Australia",confirmed,https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2027,comm
+INFOCOM,2027-05-24,2027-05-27,5,"Honolulu, USA",confirmed,https://infocom2027.ieee-infocom.org/,comm
+WCNC,,,4,"Panama City, Panama",tba,https://wcnc2027.ieee-wcnc.org/,comm
+VTC-Spring,2027-06-20,2027-06-23,6,"Hamburg, Germany",confirmed,https://vtsociety.org/event/conference/vtc2027-spring,comm
+VTC-Fall,2027-09-27,2027-09-30,9,"Osaka, Japan",confirmed,https://vtsociety.org/event/conference/2027-ieee-106th-vehicular-technology-conference,comm
+ICASSP,2027-05-16,2027-05-21,5,"Toronto, Canada",confirmed,https://2027.ieeeicassp.org/,comm
+ICIP,2027-11-29,2027-12-03,11,"Singapore",confirmed,https://2027.ieeeicip.org/,comm
+ISIT,2027-06-27,2027-07-02,6,"Sorrento, Italy",confirmed,https://2027.ieee-isit.org/,comm
+ICDE,2027-05-17,2027-05-21,5,"Copenhagen, Denmark",confirmed,https://icde2027.github.io/,csys
+IPDPS,2027-06-01,2027-06-05,6,"Bellevue (Seattle), USA",confirmed,https://www.ipdps.org/ipdps2027/2027-workshops.html,csys
+ICDCS,,,7,TBA,tba,https://www.myhuiban.com/conference/193,csys
+SC,2027-11-14,2027-11-19,11,"Denver, USA",confirmed,https://www.beri.net/events/sc27-supercomputing-2027,csys
+IEEE VR,2027-02-27,2027-03-03,2,"Melbourne, Australia",confirmed,https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003316.html,csys
+IEEE VIS,2027-11-07,2027-11-12,11,"Chicago, USA",confirmed,https://ieeevis.org/,csys
+QCE,,,9,TBA,tba,https://qce.quantum.ieee.org/,csys
+ICRA,2027-05-24,2027-05-28,5,"Seoul, Korea",confirmed,https://2027.ieee-icra.org/,robo
+IROS,2027-09-26,2027-10-01,9,"Florence, Italy",confirmed,https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/,robo
+CDC,,,12,TBA,tba,https://www.ieeecss.org/conferences/financially-sponsored-conferences,robo
+ACC,2027-07-07,2027-07-09,7,"Philadelphia, USA",confirmed,https://acc2027.a2c2.org/,robo
+PES GM,2027-07-25,2027-07-29,7,"San Francisco, USA",confirmed,https://pes-gm.org/2027-san-francisco/,robo
+EMBC,2027-07-11,2027-07-15,7,"Singapore",confirmed,https://embc.embs.org/2027/,robo
+I2MTC,2027-05-17,2027-05-20,5,"Chongqing, China",confirmed,https://i2mtc.ieee-ims.org/,robo
