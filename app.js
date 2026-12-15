@@ -72,20 +72,10 @@
     document.getElementById('count').textContent = list.length + ' of ' + data.conferences.length + ' conferences shown, ' + dated + ' with announced dates.';
     var box = document.getElementById('cards');
     box.textContent = '';
-    if (state.q) {
-      // one quarter picked: split it by continent
-      box.className = 'months';
-      data.continents.concat(['']).forEach(function (k) {
-        var items = list.filter(function (c) { return (c.continent || '') === k; });
-        if (items.length) box.appendChild(card((k || 'Venue TBA') + ' · ' + QUARTERS[state.q - 1].split(' · ')[0], items, true));
-      });
-    } else {
-      box.className = 'months quarters';
-      QUARTERS.forEach(function (title, i) {
-        box.appendChild(card(title + ' ' + data.year, list.filter(function (c) { return quarterOf(c) === i + 1; }), true));
-      });
+    for (var m = 1; m <= 12; m++) {
+      if (state.q && Math.floor((m - 1) / 3) + 1 !== state.q) continue;
+      box.appendChild(card(MONTHS[m - 1] + ' ' + data.year, list.filter(function (c) { return c.month === m; }), false));
     }
-    if (!list.length && state.q) box.appendChild(el('p', { class: 'empty' }, 'Nothing matches.'));
     document.querySelectorAll('#pick-q button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === String(state.q || ''))); });
     document.querySelectorAll('#pick-c button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.c)); });
     var h = [];
