@@ -806,6 +806,19 @@
    "url": "https://cvpr.thecvf.com/Conferences/2027/Dates"
   },
   {
+   "id": "DRC",
+   "name": "Device Research Conference",
+   "field": "circ",
+   "start": "2027-06-20",
+   "end": "2027-06-23",
+   "month": 6,
+   "venue": "Minneapolis, USA",
+   "country": "USA",
+   "continent": "North America",
+   "status": "confirmed",
+   "url": "https://deviceresearchconference.org/2026/"
+  },
+  {
    "id": "NEWCAS",
    "name": "IEEE International New Circuits and Systems Conference",
    "field": "circ",
@@ -882,19 +895,6 @@
    "continent": "Europe",
    "status": "confirmed",
    "url": "https://2027.ieeenano.org/"
-  },
-  {
-   "id": "DRC",
-   "name": "Device Research Conference",
-   "field": "circ",
-   "start": "",
-   "end": "",
-   "month": 6,
-   "venue": "",
-   "country": "",
-   "continent": "",
-   "status": "tba",
-   "url": "https://www.imec-int.com/en/events/drc-2026"
   },
   {
    "id": "GLSVLSI",
@@ -1339,28 +1339,15 @@
    "url": "https://psma.com/conferences/PwrSoC"
   },
   {
-   "id": "QCE",
-   "name": "IEEE International Conference on Quantum Computing and Engineering",
-   "field": "csys",
-   "start": "",
-   "end": "",
-   "month": 9,
-   "venue": "",
-   "country": "",
-   "continent": "",
-   "status": "tba",
-   "url": "https://qce.quantum.ieee.org/"
-  },
-  {
    "id": "SOCC",
    "name": "IEEE International System-on-Chip Conference",
    "field": "circ",
    "start": "",
    "end": "",
    "month": 9,
-   "venue": "",
-   "country": "",
-   "continent": "",
+   "venue": "Las Vegas, USA",
+   "country": "USA",
+   "continent": "North America",
    "status": "tba",
    "url": "https://ieee-socc.org/"
   },
@@ -1402,6 +1389,19 @@
    "continent": "North America",
    "status": "confirmed",
    "url": "https://itctestweek.org/"
+  },
+  {
+   "id": "QCE",
+   "name": "IEEE International Conference on Quantum Computing and Engineering",
+   "field": "csys",
+   "start": "2027-10-10",
+   "end": "2027-10-15",
+   "month": 10,
+   "venue": "Raleigh, USA",
+   "country": "USA",
+   "continent": "North America",
+   "status": "confirmed",
+   "url": "https://qce.quantum.ieee.org/"
   },
   {
    "id": "CCS",

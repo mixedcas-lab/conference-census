@@ -5,12 +5,12 @@ NEWCAS,2027-06-20,2027-06-23,6,"Cork, Ireland",confirmed,https://ieee-cas.org/ev
 ICECS,2027-11-14,2027-11-17,11,"Tunis, Tunisia",confirmed,https://ieee-cas.org/event/conference/2027-ieee-34th-international-conference-electronics-circuits-and-systems,circ
 APCCAS,2027-09-22,2027-09-24,9,"Hangzhou, China",confirmed,https://easychair.org/cfp/APCCAS2027,circ
 ISVLSI,,,7,TBA,tba,https://www.ieee-isvlsi.org/,circ
-SOCC,,,9,TBA,tba,https://ieee-socc.org/,circ
+SOCC,,,9,"Las Vegas, USA",tba,https://ieee-socc.org/,circ
 ICCD,,,11,TBA,tba,https://www.iccd-conf.com/,circ
 ITC,2027-10-10,2027-10-15,10,"San Antonio, USA",confirmed,https://itctestweek.org/,circ
 VTS,,,4,TBA,tba,https://www.myhuiban.com/conference/1489,circ
 ETS,,,5,TBA,tba,https://www.myhuiban.com/conference/1485,circ
-DRC,,,6,TBA,tba,https://www.imec-int.com/en/events/drc-2026,circ
+DRC,2027-06-20,2027-06-23,6,"Minneapolis, USA",confirmed,https://deviceresearchconference.org/2026/,circ
 ECTC,2027-06-01,2027-06-04,6,"Aurora (Denver), USA",confirmed,https://ectc.net/,circ
 IEEE SENSORS,2027-10-24,2027-10-27,10,"Sydney, Australia",confirmed,https://ieee-sensorsconference.org/2027,circ
 IUS,2027-09-12,2027-09-15,9,"Singapore",confirmed,https://ieee-ius.org/,circ
@@ -33,7 +33,7 @@ ICDCS,,,7,TBA,tba,https://www.myhuiban.com/conference/193,csys
 SC,2027-11-14,2027-11-19,11,"Denver, USA",confirmed,https://www.beri.net/events/sc27-supercomputing-2027,csys
 IEEE VR,2027-02-27,2027-03-03,2,"Melbourne, Australia",confirmed,https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003316.html,csys
 IEEE VIS,2027-11-07,2027-11-12,11,"Chicago, USA",confirmed,https://ieeevis.org/,csys
-QCE,,,9,TBA,tba,https://qce.quantum.ieee.org/,csys
+QCE,2027-10-10,2027-10-15,10,"Raleigh, USA",confirmed,https://qce.quantum.ieee.org/,csys
 ICRA,2027-05-24,2027-05-28,5,"Seoul, Korea",confirmed,https://2027.ieee-icra.org/,robo
 IROS,2027-09-26,2027-10-01,9,"Florence, Italy",confirmed,https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/,robo
 CDC,,,12,TBA,tba,https://www.ieeecss.org/conferences/financially-sponsored-conferences,robo
