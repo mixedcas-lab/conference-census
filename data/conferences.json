@@ -90,6 +90,7 @@
    "end": "2027-01-16",
    "month": 1,
    "venue": "Mexico City, Mexico",
+   "country": "Mexico",
    "status": "confirmed",
    "url": "https://popl27.sigplan.org/"
   },
@@ -101,6 +102,7 @@
    "end": "2027-01-28",
    "month": 1,
    "venue": "Tokyo, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://www.aspdac.com/aspdac2027"
   },
@@ -112,6 +114,7 @@
    "end": "2027-02-04",
    "month": 2,
    "venue": "Santa Clara, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://designcon.com/"
   },
@@ -123,6 +126,7 @@
    "end": "2027-02-18",
    "month": 2,
    "venue": "San Francisco, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.isscc.org"
   },
@@ -134,6 +138,7 @@
    "end": "2027-02-19",
    "month": 2,
    "venue": "Hong Kong, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://wsdm-conference.org/2027/"
   },
@@ -145,6 +150,7 @@
    "end": "2027-02-23",
    "month": 2,
    "venue": "Montreal, Canada",
+   "country": "Canada",
    "status": "confirmed",
    "url": "https://aaai.org/conference/aaai/aaai-27/"
   },
@@ -156,6 +162,7 @@
    "end": "2027-02-27",
    "month": 2,
    "venue": "Paris, France",
+   "country": "France",
    "status": "confirmed",
    "url": "https://www.icara.us/"
   },
@@ -167,6 +174,7 @@
    "end": "2027-03-03",
    "month": 2,
    "venue": "Melbourne, Australia",
+   "country": "Australia",
    "status": "confirmed",
    "url": "https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2026/003316.html"
   },
@@ -178,6 +186,7 @@
    "end": "2027-03-04",
    "month": 3,
    "venue": "Singapore (Marina Bay)",
+   "country": "Singapore",
    "status": "confirmed",
    "url": "https://www.nscc.sg/portfolio/item/new-dates-supercomputingasia-2027-1-4-march-2027/"
   },
@@ -189,6 +198,7 @@
    "end": "2027-03-11",
    "month": 3,
    "venue": "New Orleans, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://ieee-pels.org/conferences/conference-schedule"
   },
@@ -200,6 +210,7 @@
    "end": "2027-03-11",
    "month": 3,
    "venue": "Los Angeles, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.ofcconference.org/about/"
   },
@@ -211,6 +222,7 @@
    "end": "2027-03-16",
    "month": 3,
    "venue": "Seaside, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.myhuiban.com/conference/336"
   },
@@ -222,6 +234,7 @@
    "end": "2027-03-24",
    "month": 3,
    "venue": "Salt Lake City, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://conf.researchr.org/home/hpca-2027/"
   },
@@ -233,6 +246,7 @@
    "end": "2027-03-25",
    "month": 3,
    "venue": "San Diego, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.irps.org/future-conferences"
   },
@@ -244,6 +258,7 @@
    "end": "2027-03-24",
    "month": 3,
    "venue": "Dresden, Germany",
+   "country": "Germany",
    "status": "confirmed",
    "url": "https://www.date-conference.com/call-for-papers"
   },
@@ -255,6 +270,7 @@
    "end": "2027-04-02",
    "month": 3,
    "venue": "Taipei, Taiwan",
+   "country": "Taiwan",
    "status": "confirmed",
    "url": "https://ispd.cc/"
   },
@@ -266,6 +282,7 @@
    "end": "2027-04-09",
    "month": 4,
    "venue": "Garching (Munich), Germany",
+   "country": "Germany",
    "status": "confirmed",
    "url": "https://eftf.org/"
   },
@@ -277,6 +294,7 @@
    "end": "2027-04-15",
    "month": 4,
    "venue": "Heraklion, Greece",
+   "country": "Greece",
    "status": "confirmed",
    "url": "https://www.asplos-conference.org/"
   },
@@ -288,6 +306,7 @@
    "end": "2027-04-16",
    "month": 4,
    "venue": "Tokyo, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": ""
   },
@@ -299,6 +318,7 @@
    "end": "2027-04-21",
    "month": 4,
    "venue": "San Diego, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.ieee-cicc.org"
   },
@@ -310,6 +330,7 @@
    "end": "",
    "month": 4,
    "venue": "Rabat, Morocco",
+   "country": "Morocco",
    "status": "confirmed",
    "url": "https://2027.eurosys.org"
   },
@@ -321,6 +342,7 @@
    "end": "2027-05-01",
    "month": 4,
    "venue": "Dublin, Ireland",
+   "country": "Ireland",
    "status": "confirmed",
    "url": "https://conf.researchr.org/home/icse-2027/"
   },
@@ -332,6 +354,7 @@
    "end": "2027-04-30",
    "month": 4,
    "venue": "",
+   "country": "",
    "status": "confirmed",
    "url": "https://iclr.cc/Conferences/2027/Dates"
   },
@@ -343,6 +366,7 @@
    "end": "",
    "month": 4,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://isqed.org"
   },
@@ -354,6 +378,7 @@
    "end": "",
    "month": 4,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.myhuiban.com/conference/1489"
   },
@@ -365,6 +390,7 @@
    "end": "",
    "month": 4,
    "venue": "Panama City, Panama",
+   "country": "Panama",
    "status": "tba",
    "url": "https://wcnc2027.ieee-wcnc.org/"
   },
@@ -376,6 +402,7 @@
    "end": "2027-05-12",
    "month": 5,
    "venue": "Monterey, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -387,6 +414,7 @@
    "end": "2027-05-14",
    "month": 5,
    "venue": "Pittsburgh, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://sigchi.org/events/chi-2027/"
   },
@@ -398,6 +426,7 @@
    "end": "2027-05-14",
    "month": 5,
    "venue": "Jeju, Korea",
+   "country": "Korea",
    "status": "confirmed",
    "url": "https://ieeemagnetics.org/conferences/conferences-overview/calendar"
   },
@@ -409,6 +438,7 @@
    "end": "2027-05-14",
    "month": 5,
    "venue": "Dublin, Ireland",
+   "country": "Ireland",
    "status": "confirmed",
    "url": "https://www2027.thewebconf.org/"
   },
@@ -420,6 +450,7 @@
    "end": "2027-05-13",
    "month": 5,
    "venue": "Providence, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.usenix.org/conferences/upcoming"
   },
@@ -431,6 +462,7 @@
    "end": "2027-05-21",
    "month": 5,
    "venue": "Toronto, Canada",
+   "country": "Canada",
    "status": "confirmed",
    "url": "https://2027.ieeeicassp.org/"
   },
@@ -442,6 +474,7 @@
    "end": "2027-05-20",
    "month": 5,
    "venue": "Chongqing, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://i2mtc.ieee-ims.org/"
   },
@@ -453,6 +486,7 @@
    "end": "2027-05-21",
    "month": 5,
    "venue": "Copenhagen, Denmark",
+   "country": "Denmark",
    "status": "confirmed",
    "url": "https://icde2027.github.io/"
   },
@@ -464,6 +498,7 @@
    "end": "2027-05-19",
    "month": 5,
    "venue": "Montreal, Canada",
+   "country": "Canada",
    "status": "confirmed",
    "url": "https://sp2027.ieee-security.org/"
   },
@@ -475,6 +510,7 @@
    "end": "2027-05-20",
    "month": 5,
    "venue": "Boulder, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://sensys.acm.org/2027/"
   },
@@ -486,6 +522,7 @@
    "end": "2027-05-28",
    "month": 5,
    "venue": "San Antonio, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -497,6 +534,7 @@
    "end": "2027-05-25",
    "month": 5,
    "venue": "San Antonio, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -508,6 +546,7 @@
    "end": "2027-05-28",
    "month": 5,
    "venue": "Seoul, Korea",
+   "country": "Korea",
    "status": "confirmed",
    "url": "https://2027.ieee-icra.org/"
   },
@@ -519,6 +558,7 @@
    "end": "2027-05-27",
    "month": 5,
    "venue": "Honolulu, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://infocom2027.ieee-infocom.org/"
   },
@@ -530,6 +570,7 @@
    "end": "2027-06-03",
    "month": 5,
    "venue": "Washington, DC, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.comsoc.org/conferences-events/ieee-international-conference-communications-2027"
   },
@@ -541,6 +582,7 @@
    "end": "",
    "month": 5,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.myhuiban.com/conference/1485"
   },
@@ -552,6 +594,7 @@
    "end": "2027-06-04",
    "month": 6,
    "venue": "Aurora (Denver), USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://ectc.net/"
   },
@@ -563,6 +606,7 @@
    "end": "2027-06-05",
    "month": 6,
    "venue": "Bellevue (Seattle), USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.ipdps.org/ipdps2027/2027-workshops.html"
   },
@@ -574,6 +618,7 @@
    "end": "2027-06-09",
    "month": 6,
    "venue": "Atlanta, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://iscaconf.org/isca2027/"
   },
@@ -585,6 +630,7 @@
    "end": "2027-06-11",
    "month": 6,
    "venue": "Atlanta, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://pldi27.sigplan.org/"
   },
@@ -596,6 +642,7 @@
    "end": "2027-06-09",
    "month": 6,
    "venue": "Bordeaux, France",
+   "country": "France",
    "status": "confirmed",
    "url": "https://ieee-cas.org/event/conference/2027-ieee-international-symposium-circuits-and-systems"
   },
@@ -607,6 +654,7 @@
    "end": "2027-06-11",
    "month": 6,
    "venue": "Atlanta, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://acm-stoc.org/"
   },
@@ -618,6 +666,7 @@
    "end": "2027-06-11",
    "month": 6,
    "venue": "Atlanta, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://sigmetrics.org/sigmetrics2027/pages/cfp.html"
   },
@@ -629,6 +678,7 @@
    "end": "2027-06-17",
    "month": 6,
    "venue": "Taipei, Taiwan",
+   "country": "Taiwan",
    "status": "confirmed",
    "url": ""
   },
@@ -640,6 +690,7 @@
    "end": "2027-06-19",
    "month": 6,
    "venue": "Huntington Beach, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://2027.sigmodconf.hosting.acm.org/"
   },
@@ -651,6 +702,7 @@
    "end": "2027-06-17",
    "month": 6,
    "venue": "Austin, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -662,6 +714,7 @@
    "end": "2027-06-17",
    "month": 6,
    "venue": "Seville, Spain",
+   "country": "Spain",
    "status": "confirmed",
    "url": ""
   },
@@ -673,6 +726,7 @@
    "end": "2027-06-25",
    "month": 6,
    "venue": "Kyoto, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://2027.apsursi.org/"
   },
@@ -684,6 +738,7 @@
    "end": "2027-06-24",
    "month": 6,
    "venue": "Seattle, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://cvpr.thecvf.com/Conferences/2027/Dates"
   },
@@ -695,6 +750,7 @@
    "end": "2027-06-23",
    "month": 6,
    "venue": "Cork, Ireland",
+   "country": "Ireland",
    "status": "confirmed",
    "url": "https://ieee-cas.org/event/conference/2027-ieee-25th-interregional-newcas-conference"
   },
@@ -706,6 +762,7 @@
    "end": "2027-06-24",
    "month": 6,
    "venue": "Kyoto, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": ""
   },
@@ -717,6 +774,7 @@
    "end": "2027-06-23",
    "month": 6,
    "venue": "Hamburg, Germany",
+   "country": "Germany",
    "status": "confirmed",
    "url": "https://vtsociety.org/event/conference/vtc2027-spring"
   },
@@ -728,6 +786,7 @@
    "end": "2027-06-25",
    "month": 6,
    "venue": "Bellevue, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://mlsys.org"
   },
@@ -739,6 +798,7 @@
    "end": "2027-07-02",
    "month": 6,
    "venue": "Sorrento, Italy",
+   "country": "Italy",
    "status": "confirmed",
    "url": "https://2027.ieee-isit.org/"
   },
@@ -750,6 +810,7 @@
    "end": "2027-07-02",
    "month": 6,
    "venue": "Messina, Italy",
+   "country": "Italy",
    "status": "confirmed",
    "url": "https://2027.ieeenano.org/"
   },
@@ -761,6 +822,7 @@
    "end": "",
    "month": 6,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.imec-int.com/en/events/drc-2026"
   },
@@ -772,6 +834,7 @@
    "end": "",
    "month": 6,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://glsvlsi.org"
   },
@@ -783,6 +846,7 @@
    "end": "2027-07-09",
    "month": 7,
    "venue": "Philadelphia, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://acc2027.a2c2.org/"
   },
@@ -794,6 +858,7 @@
    "end": "2027-07-09",
    "month": 7,
    "venue": "Baltimore, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.usenix.org/conferences/upcoming"
   },
@@ -805,6 +870,7 @@
    "end": "2027-07-14",
    "month": 7,
    "venue": "San Jose, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://dac.com"
   },
@@ -816,6 +882,7 @@
    "end": "2027-07-15",
    "month": 7,
    "venue": "Singapore",
+   "country": "Singapore",
    "status": "confirmed",
    "url": "https://embc.embs.org/2027/"
   },
@@ -827,6 +894,7 @@
    "end": "2027-07-16",
    "month": 7,
    "venue": "Portland, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.emcs.org/ieee-symposia-schedule.html"
   },
@@ -838,6 +906,7 @@
    "end": "2027-07-16",
    "month": 7,
    "venue": "Shenzhen, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://conf.researchr.org/home/fse-2027"
   },
@@ -849,6 +918,7 @@
    "end": "2027-07-24",
    "month": 7,
    "venue": "San Jose, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://sigir2027.org"
   },
@@ -860,6 +930,7 @@
    "end": "2027-07-29",
    "month": 7,
    "venue": "San Francisco, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://pes-gm.org/2027-san-francisco/"
   },
@@ -871,6 +942,7 @@
    "end": "2027-08-06",
    "month": 7,
    "venue": "Rio de Janeiro, Brazil",
+   "country": "Brazil",
    "status": "confirmed",
    "url": "https://icml.cc/Conferences/2027/Dates"
   },
@@ -882,6 +954,7 @@
    "end": "",
    "month": 7,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.myhuiban.com/conference/193"
   },
@@ -893,6 +966,7 @@
    "end": "",
    "month": 7,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.ieee-isvlsi.org/"
   },
@@ -904,6 +978,7 @@
    "end": "",
    "month": 7,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": ""
   },
@@ -915,6 +990,7 @@
    "end": "2027-08-05",
    "month": 8,
    "venue": "San Jose, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://kdd2027.kdd.org"
   },
@@ -926,6 +1002,7 @@
    "end": "2027-08-13",
    "month": 8,
    "venue": "Kyoto, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://www.ijcai.org/future_conferences"
   },
@@ -937,6 +1014,7 @@
    "end": "2027-08-12",
    "month": 8,
    "venue": "Lafayette, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://ieee-cas.org/event/conference/2027-ieee-international-midwest-symposium-circuits-and-systems"
   },
@@ -948,6 +1026,7 @@
    "end": "2027-08-12",
    "month": 8,
    "venue": "Bangkok, Thailand",
+   "country": "Thailand",
    "status": "confirmed",
    "url": "https://conferences.sigcomm.org/sigcomm/2027/"
   },
@@ -959,6 +1038,7 @@
    "end": "2027-08-12",
    "month": 8,
    "venue": "Anaheim, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.siggraph.org/"
   },
@@ -970,6 +1050,7 @@
    "end": "2027-08-13",
    "month": 8,
    "venue": "Denver, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.usenix.org/conferences/upcoming"
   },
@@ -981,6 +1062,7 @@
    "end": "2027-08-22",
    "month": 8,
    "venue": "Kyoto, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://2027.aclweb.org/"
   },
@@ -992,6 +1074,7 @@
    "end": "2027-08-27",
    "month": 8,
    "venue": "Honolulu, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://recsys.acm.org/recsys27/"
   },
@@ -1003,6 +1086,7 @@
    "end": "2027-08-27",
    "month": 8,
    "venue": "Athens, Greece",
+   "country": "Greece",
    "status": "confirmed",
    "url": "https://www.vldb.org/2027/"
   },
@@ -1014,6 +1098,7 @@
    "end": "",
    "month": 8,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://hotchips.org"
   },
@@ -1025,6 +1110,7 @@
    "end": "",
    "month": 8,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://hoti.org"
   },
@@ -1036,6 +1122,7 @@
    "end": "",
    "month": 8,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://islped.org"
   },
@@ -1047,6 +1134,7 @@
    "end": "2027-09-09",
    "month": 9,
    "venue": "Helsinki, Finland",
+   "country": "Finland",
    "status": "confirmed",
    "url": ""
   },
@@ -1058,6 +1146,7 @@
    "end": "2027-09-16",
    "month": 9,
    "venue": "Providence, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -1069,6 +1158,7 @@
    "end": "2027-09-15",
    "month": 9,
    "venue": "Singapore",
+   "country": "Singapore",
    "status": "confirmed",
    "url": "https://ieee-ius.org/"
   },
@@ -1080,6 +1170,7 @@
    "end": "2027-09-22",
    "month": 9,
    "venue": "Hangzhou, China",
+   "country": "China",
    "status": "confirmed",
    "url": ""
   },
@@ -1091,6 +1182,7 @@
    "end": "2027-09-24",
    "month": 9,
    "venue": "Hangzhou, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://easychair.org/cfp/APCCAS2027"
   },
@@ -1102,6 +1194,7 @@
    "end": "2027-10-01",
    "month": 9,
    "venue": "Florence, Italy",
+   "country": "Italy",
    "status": "confirmed",
    "url": "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/"
   },
@@ -1113,6 +1206,7 @@
    "end": "2027-09-30",
    "month": 9,
    "venue": "Osaka, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://vtsociety.org/event/conference/2027-ieee-106th-vehicular-technology-conference"
   },
@@ -1124,6 +1218,7 @@
    "end": "",
    "month": 9,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://mlcad.org"
   },
@@ -1135,6 +1230,7 @@
    "end": "",
    "month": 9,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://psma.com/conferences/PwrSoC"
   },
@@ -1146,6 +1242,7 @@
    "end": "",
    "month": 9,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://qce.quantum.ieee.org/"
   },
@@ -1157,6 +1254,7 @@
    "end": "",
    "month": 9,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://ieee-socc.org/"
   },
@@ -1168,6 +1266,7 @@
    "end": "2027-10-08",
    "month": 10,
    "venue": "Hong Kong, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://www.thecvf.com/?cat=2"
   },
@@ -1179,6 +1278,7 @@
    "end": "2027-10-14",
    "month": 10,
    "venue": "Milan, Italy",
+   "country": "Italy",
    "status": "confirmed",
    "url": ""
   },
@@ -1190,6 +1290,7 @@
    "end": "2027-10-15",
    "month": 10,
    "venue": "San Antonio, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://itctestweek.org/"
   },
@@ -1201,6 +1302,7 @@
    "end": "2027-10-15",
    "month": 10,
    "venue": "Atlanta, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.sigsac.org/ccs/CCS2027/"
   },
@@ -1212,6 +1314,7 @@
    "end": "2027-10-16",
    "month": 10,
    "venue": "Oslo, Norway",
+   "country": "Norway",
    "status": "confirmed",
    "url": "https://ieee-cas.org/event/conference/2027-ieee-biomedical-circuits-and-systems-conference"
   },
@@ -1223,6 +1326,7 @@
    "end": "2027-10-20",
    "month": 10,
    "venue": "Philadelphia, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://cscw.acm.org/2027/"
   },
@@ -1234,6 +1338,7 @@
    "end": "2027-10-22",
    "month": 10,
    "venue": "Athens, Greece",
+   "country": "Greece",
    "status": "confirmed",
    "url": "https://www.sigmobile.org/mobicom/2027"
   },
@@ -1245,6 +1350,7 @@
    "end": "2027-10-27",
    "month": 10,
    "venue": "Sydney, Australia",
+   "country": "Australia",
    "status": "confirmed",
    "url": "https://ieee-sensorsconference.org/2027"
   },
@@ -1256,6 +1362,7 @@
    "end": "2027-10-27",
    "month": 10,
    "venue": "Athens, Greece",
+   "country": "Greece",
    "status": "confirmed",
    "url": ""
   },
@@ -1267,6 +1374,7 @@
    "end": "2027-10-29",
    "month": 10,
    "venue": "Vienna, Austria",
+   "country": "Austria",
    "status": "confirmed",
    "url": "https://uist.acm.org/"
   },
@@ -1278,6 +1386,7 @@
    "end": "",
    "month": 10,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "http://www.epeps.org/"
   },
@@ -1289,6 +1398,7 @@
    "end": "",
    "month": 10,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.microarch.org"
   },
@@ -1300,6 +1410,7 @@
    "end": "",
    "month": 10,
    "venue": "Vancouver? (TBA)",
+   "country": "",
    "status": "tba",
    "url": "https://www.sigops.org/newsletter-issue/3952/"
   },
@@ -1311,6 +1422,7 @@
    "end": "2027-11-05",
    "month": 11,
    "venue": "Sydney, Australia",
+   "country": "Australia",
    "status": "confirmed",
    "url": "https://cikm2027.org"
   },
@@ -1322,6 +1434,7 @@
    "end": "2027-11-12",
    "month": 11,
    "venue": "Chicago, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://ieeevis.org/"
   },
@@ -1333,6 +1446,7 @@
    "end": "2027-11-12",
    "month": 11,
    "venue": "Hong Kong, China",
+   "country": "China",
    "status": "confirmed",
    "url": "https://acmmm.org/"
   },
@@ -1344,6 +1458,7 @@
    "end": "2027-11-17",
    "month": 11,
    "venue": "Tunis, Tunisia",
+   "country": "Tunisia",
    "status": "confirmed",
    "url": "https://ieee-cas.org/event/conference/2027-ieee-34th-international-conference-electronics-circuits-and-systems"
   },
@@ -1355,6 +1470,7 @@
    "end": "2027-11-19",
    "month": 11,
    "venue": "Denver, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": "https://www.beri.net/events/sc27-supercomputing-2027"
   },
@@ -1366,6 +1482,7 @@
    "end": "2027-12-03",
    "month": 11,
    "venue": "Singapore",
+   "country": "Singapore",
    "status": "confirmed",
    "url": "https://2027.ieeeicip.org/"
   },
@@ -1377,6 +1494,7 @@
    "end": "2027-12-03",
    "month": 11,
    "venue": "Tokyo, Japan",
+   "country": "Japan",
    "status": "confirmed",
    "url": "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/"
   },
@@ -1388,6 +1506,7 @@
    "end": "",
    "month": 11,
    "venue": "Guangzhou, China",
+   "country": "China",
    "status": "tba",
    "url": ""
   },
@@ -1399,6 +1518,7 @@
    "end": "",
    "month": 11,
    "venue": "Mexico/C. America (TBA)",
+   "country": "",
    "status": "tba",
    "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027"
   },
@@ -1410,6 +1530,7 @@
    "end": "",
    "month": 11,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://focs.computer.org/"
   },
@@ -1421,6 +1542,7 @@
    "end": "",
    "month": 11,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://iccad.com"
   },
@@ -1432,6 +1554,7 @@
    "end": "",
    "month": 11,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.iccd-conf.com/"
   },
@@ -1443,6 +1566,7 @@
    "end": "2027-12-08",
    "month": 12,
    "venue": "San Francisco, USA",
+   "country": "USA",
    "status": "confirmed",
    "url": ""
   },
@@ -1454,6 +1578,7 @@
    "end": "2027-12-16",
    "month": 12,
    "venue": "Sydney, Australia",
+   "country": "Australia",
    "status": "confirmed",
    "url": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2027"
   },
@@ -1465,6 +1590,7 @@
    "end": "",
    "month": 12,
    "venue": "",
+   "country": "",
    "status": "tba",
    "url": "https://www.ieeecss.org/conferences/financially-sponsored-conferences"
   },
@@ -1476,6 +1602,7 @@
    "end": "",
    "month": 12,
    "venue": "TBA (Europe)",
+   "country": "",
    "status": "tba",
    "url": "https://neurips.cc/Conferences/FutureMeetings"
   }

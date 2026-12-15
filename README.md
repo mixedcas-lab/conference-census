@@ -1,8 +1,3 @@
-<p>
-  <a href="https://mcas.uos.ac.kr"><img src="assets/mcaslab.png" alt="MCAS Lab" height="34"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.uos.ac.kr"><img src="assets/uos.png" alt="University of Seoul" height="20"></a>
-</p>
 
 # Conference Census
 

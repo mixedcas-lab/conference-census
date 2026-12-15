@@ -4,7 +4,7 @@
 Sources: census.csv (circuits/EDA/architecture list shared with the Census sites),
 acm_ai.csv, ieee.csv, extra.csv (hand additions). Edit the CSVs, then run this script.
 """
-import csv, json, os, datetime as dt
+import csv, json, os, re, datetime as dt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, '..', 'data', 'src')
@@ -191,10 +191,12 @@ def main():
             city = r['city_country'].strip()
             status = 'confirmed' if start else 'tba'
             src = r.get('source_url', '').strip()
+            country = '' if (not city or 'TBA' in city.upper()) else re.sub(r'\s*\(.*?\)', '', city.split(',')[-1]).strip()
             out.append({
                 'id': cid, 'name': NAMES.get(cid, ''), 'field': field,
                 'start': start, 'end': end, 'month': int(r['month']),
                 'venue': '' if city.upper() == 'TBA' else city,
+                'country': country,
                 'status': status,
                 'url': src if src.startswith('http') else '',
             })
