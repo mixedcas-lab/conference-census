@@ -195,8 +195,8 @@
    "url": "https://aaai.org/conference/aaai/aaai-27/"
   },
   {
-   "id": "NEPCON JAPAN",
-   "name": "NEPCON JAPAN (electronics manufacturing and packaging show)",
+   "id": "NEPCON Tokyo",
+   "name": "NEPCON JAPAN Tokyo (electronics manufacturing and packaging show)",
    "field": "circ",
    "start": "2027-02-17",
    "end": "2027-02-19",
@@ -531,6 +531,19 @@
    "continent": "North America",
    "status": "confirmed",
    "url": "https://www.usenix.org/conferences/upcoming"
+  },
+  {
+   "id": "NEPCON Osaka",
+   "name": "NEPCON JAPAN Osaka",
+   "field": "circ",
+   "start": "2027-05-12",
+   "end": "2027-05-14",
+   "month": 5,
+   "venue": "Osaka, Japan",
+   "country": "Japan",
+   "continent": "Asia",
+   "status": "confirmed",
+   "url": "https://www.nepconjapan.jp/osaka/en-gb.html"
   },
   {
    "id": "ICASSP",
@@ -1274,6 +1287,19 @@
    "url": ""
   },
   {
+   "id": "NEPCON Autumn",
+   "name": "NEPCON JAPAN Autumn (Makuhari Messe)",
+   "field": "circ",
+   "start": "2027-09-08",
+   "end": "2027-09-10",
+   "month": 9,
+   "venue": "Chiba (Makuhari), Japan",
+   "country": "Japan",
+   "continent": "Asia",
+   "status": "confirmed",
+   "url": "https://www.nepconjapan.jp/autumn/en-gb.html"
+  },
+  {
    "id": "ECCE",
    "name": "IEEE Energy Conversion Congress and Exposition",
    "field": "pwr",
@@ -1727,6 +1753,19 @@
    "continent": "",
    "status": "tba",
    "url": "https://www.iccd-conf.com/"
+  },
+  {
+   "id": "NEPCON Nagoya",
+   "name": "NEPCON JAPAN Nagoya",
+   "field": "circ",
+   "start": "",
+   "end": "",
+   "month": 11,
+   "venue": "Nagoya, Japan",
+   "country": "Japan",
+   "continent": "Asia",
+   "status": "tba",
+   "url": "https://www.nepconjapan.jp/nagoya/en-gb.html"
   },
   {
    "id": "IEDM",
