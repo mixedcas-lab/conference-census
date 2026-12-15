@@ -1,3 +1,4 @@
 id,start,end,month,city_country,status,source_url,group
 ICARA,2027-02-25,2027-02-27,2,"Paris, France",confirmed,https://www.icara.us/,robo
 SCA,2027-03-01,2027-03-04,3,"Singapore (Marina Bay)",confirmed,https://www.nscc.sg/portfolio/item/new-dates-supercomputingasia-2027-1-4-march-2027/,csys
+SSCI,2027-02-14,2027-02-17,2,"Gold Coast, Australia",confirmed,https://attend.ieee.org/ssci-2027/,ai

@@ -143,6 +143,19 @@
    "url": "https://www.isscc.org"
   },
   {
+   "id": "SSCI",
+   "name": "IEEE Symposium Series on Computational Intelligence",
+   "field": "ai",
+   "start": "2027-02-14",
+   "end": "2027-02-17",
+   "month": 2,
+   "venue": "Gold Coast, Australia",
+   "country": "Australia",
+   "continent": "Oceania",
+   "status": "confirmed",
+   "url": "https://attend.ieee.org/ssci-2027/"
+  },
+  {
    "id": "WSDM",
    "name": "ACM International Conference on Web Search and Data Mining",
    "field": "dbweb",

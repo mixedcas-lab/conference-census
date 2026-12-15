@@ -179,6 +179,7 @@ NAMES = {
  'I2MTC': 'IEEE International Instrumentation and Measurement Technology Conference',
  'ICARA': 'International Conference on Automation, Robotics and Applications',
  'SCA': 'SupercomputingAsia',
+ 'SSCI': 'IEEE Symposium Series on Computational Intelligence',
 }
 
 
