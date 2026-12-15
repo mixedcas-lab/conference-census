@@ -180,6 +180,9 @@ NAMES = {
  'ICARA': 'International Conference on Automation, Robotics and Applications',
  'SCA': 'SupercomputingAsia',
  'SSCI': 'IEEE Symposium Series on Computational Intelligence',
+ 'SISC': 'IEEE Semiconductor Interface Specialists Conference',
+ 'NEPCON JAPAN': 'NEPCON JAPAN (electronics manufacturing and packaging show)',
+ 'CES': 'CES (Consumer Electronics Show)',
 }
 
 

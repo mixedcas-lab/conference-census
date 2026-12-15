@@ -91,6 +91,19 @@
  ],
  "conferences": [
   {
+   "id": "CES",
+   "name": "CES (Consumer Electronics Show)",
+   "field": "csys",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "month": 1,
+   "venue": "Las Vegas, USA",
+   "country": "USA",
+   "continent": "North America",
+   "status": "confirmed",
+   "url": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+  },
+  {
    "id": "POPL",
    "name": "ACM SIGPLAN Symposium on Principles of Programming Languages",
    "field": "theory",
@@ -180,6 +193,19 @@
    "continent": "North America",
    "status": "confirmed",
    "url": "https://aaai.org/conference/aaai/aaai-27/"
+  },
+  {
+   "id": "NEPCON JAPAN",
+   "name": "NEPCON JAPAN (electronics manufacturing and packaging show)",
+   "field": "circ",
+   "start": "2027-02-17",
+   "end": "2027-02-19",
+   "month": 2,
+   "venue": "Tokyo, Japan",
+   "country": "Japan",
+   "continent": "Asia",
+   "status": "confirmed",
+   "url": "https://www.nepconjapan.jp/tokyo/en-gb.html"
   },
   {
    "id": "ICARA",
@@ -1753,6 +1779,19 @@
    "continent": "Europe",
    "status": "tba",
    "url": "https://neurips.cc/Conferences/FutureMeetings"
+  },
+  {
+   "id": "SISC",
+   "name": "IEEE Semiconductor Interface Specialists Conference",
+   "field": "circ",
+   "start": "",
+   "end": "",
+   "month": 12,
+   "venue": "",
+   "country": "",
+   "continent": "",
+   "status": "tba",
+   "url": "https://www.ieeesisc.org"
   }
  ]
 }
