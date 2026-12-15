@@ -25,3 +25,5 @@ Edit a CSV row (`id,start,end,month,city_country,status,source_url,group`; leave
 python3 scripts/build_data.py
 git add -A && git commit -m "data: ..." && git push
 ```
+
+When you change `app.js` or `style.css`, bump the `?v=` number on both in `index.html` so browsers do not mix a cached page with new code.
