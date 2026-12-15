@@ -25,31 +25,21 @@
         <input type="search" id="q" placeholder="Search acronym, name or city" autocomplete="off">
       </label>
       <div class="seg" role="group" aria-label="View">
-        <button type="button" class="seg-btn" data-view="months" aria-pressed="true">Months</button>
-        <button type="button" class="seg-btn" data-view="countries" aria-pressed="false">Countries</button>
-        <button type="button" class="seg-btn" data-view="list" aria-pressed="false">List</button>
+        <button type="button" class="seg-btn" data-view="quarters" aria-pressed="true">Quarters</button>
+        <button type="button" class="seg-btn" data-view="continents" aria-pressed="false">Continents</button>
       </div>
       <label class="check"><input type="checkbox" id="hide-tba"> Hide TBA</label>
       <button type="button" class="btn" id="ics" title="Download the conferences shown (with dates) as a calendar file">Download .ics</button>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Fields"></div>
     <p class="count" id="count" aria-live="polite"></p>
   </section>
 
-  <section id="view-months" class="months" aria-label="Conferences by month"></section>
-  <section id="view-countries" class="months" aria-label="Conferences by country" hidden></section>
-  <section id="view-list" class="list" aria-label="Conference list" hidden>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">Dates</th><th scope="col">Conference</th><th scope="col">Venue</th><th scope="col">Field</th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-  </section>
+  <section id="view-quarters" class="months quarters" aria-label="Conferences by quarter"></section>
+  <section id="view-continents" class="months" aria-label="Conferences by continent" hidden></section>
 </main>
 
 <footer class="wrap foot">
-  <p>Dates are local to the venue and come from each conference's official site or call for papers, checked in December 2026. Faded entries have no announced 2027 dates yet and sit in the month they usually take. Always confirm on the official site before booking travel.</p>
+  <p>Dates are local to the venue and come from each conference's official site or call for papers, checked in December 2026. Faded entries have no announced 2027 dates yet and sit in the quarter or month they usually take. Always confirm on the official site before booking travel.</p>
   <p>Maintained by MCAS Lab, University of Seoul.</p>
 </footer>
 <script src="app.js"></script>

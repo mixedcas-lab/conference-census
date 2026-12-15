@@ -4,7 +4,7 @@
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var MON = MONTHS.map(function (m) { return m.slice(0, 3); });
   var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var state = { q: '', view: 'months', hideTba: false, off: {} };
+  var state = { q: '', view: 'quarters', hideTba: false };
   var data, fieldOf = {};
 
   function store(k, v) { try { localStorage.setItem('cc.' + k, JSON.stringify(v)); } catch (e) { /* no storage */ } }
@@ -30,10 +30,9 @@
   function visible() {
     var q = state.q.trim().toLowerCase();
     return data.conferences.filter(function (c) {
-      if (state.off[c.field]) return false;
       if (state.hideTba && c.status === 'tba') return false;
       if (!q) return true;
-      return (c.id + ' ' + c.name + ' ' + c.venue + ' ' + c.country + ' ' + (fieldOf[c.field] || {}).label).toLowerCase().indexOf(q) >= 0;
+      return (c.id + ' ' + c.name + ' ' + c.venue + ' ' + c.country + ' ' + c.continent).toLowerCase().indexOf(q) >= 0;
     });
   }
 
@@ -62,73 +61,35 @@
     return sec;
   }
 
-  function renderMonths(list) {
-    var box = document.getElementById('view-months');
-    box.textContent = '';
-    for (var m = 1; m <= 12; m++) {
-      box.appendChild(card(MONTHS[m - 1] + ' ' + data.year, list.filter(function (c) { return c.month === m; }), false));
-    }
-  }
+  var QUARTERS = ['Q1 · January–March', 'Q2 · April–June', 'Q3 · July–September', 'Q4 · October–December'];
 
-  function renderCountries(list) {
-    var box = document.getElementById('view-countries');
+  function renderQuarters(list) {
+    var box = document.getElementById('view-quarters');
     box.textContent = '';
-    var groups = {};
-    list.forEach(function (c) { var k = c.country || ''; (groups[k] = groups[k] || []).push(c); });
-    Object.keys(groups).sort(function (a, b) {
-      if (!a) return 1; if (!b) return -1;
-      return groups[b].length - groups[a].length || a.localeCompare(b);
-    }).forEach(function (k) { box.appendChild(card(k || 'Venue TBA', groups[k], true)); });
-    if (!list.length) box.appendChild(el('p', { class: 'empty' }, 'Nothing matches the filters.'));
-  }
-
-  function renderList(list) {
-    var body = document.getElementById('rows');
-    body.textContent = '';
-    list.forEach(function (c) {
-      var tr = el('tr', { class: c.status === 'tba' ? 'tba' : '', style: '--k:' + color(c.field) });
-      tr.appendChild(el('td', { class: 'd' }, c.status === 'tba' ? MONTHS[c.month - 1] + ' (TBA)' : dates(c)));
-      var td = el('td');
-      td.appendChild(idNode(c));
-      if (c.name !== c.id) td.appendChild(el('span', { class: 'nm' }, c.name));
-      tr.appendChild(td);
-      tr.appendChild(el('td', null, venue(c)));
-      var f = el('td'); f.appendChild(el('span', { class: 'fld' }, (fieldOf[c.field] || {}).label || c.field));
-      tr.appendChild(f);
-      body.appendChild(tr);
+    QUARTERS.forEach(function (title, q) {
+      box.appendChild(card(title + ' ' + data.year, list.filter(function (c) { return Math.floor((c.month - 1) / 3) === q; }), true));
     });
+  }
+
+  function renderContinents(list) {
+    var box = document.getElementById('view-continents');
+    box.textContent = '';
+    var order = data.continents.concat(['']);
+    order.forEach(function (k) {
+      var items = list.filter(function (c) { return (c.continent || '') === k; });
+      if (items.length) box.appendChild(card(k || 'Venue TBA', items, true));
+    });
+    if (!list.length) box.appendChild(el('p', { class: 'empty' }, 'Nothing matches the search.'));
   }
 
   function render() {
     var list = visible();
     var dated = list.filter(function (c) { return c.status !== 'tba'; }).length;
     document.getElementById('count').textContent = list.length + ' of ' + data.conferences.length + ' conferences shown, ' + dated + ' with announced dates.';
-    document.getElementById('view-months').hidden = state.view !== 'months';
-    document.getElementById('view-countries').hidden = state.view !== 'countries';
-    document.getElementById('view-list').hidden = state.view !== 'list';
-    if (state.view === 'months') renderMonths(list);
-    else if (state.view === 'countries') renderCountries(list);
-    else renderList(list);
+    document.getElementById('view-quarters').hidden = state.view !== 'quarters';
+    document.getElementById('view-continents').hidden = state.view !== 'continents';
+    if (state.view === 'continents') renderContinents(list); else renderQuarters(list);
     document.querySelectorAll('.seg-btn').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === state.view)); });
-    document.querySelectorAll('.chip[data-field]').forEach(function (b) { b.setAttribute('aria-pressed', String(!state.off[b.dataset.field])); });
-  }
-
-  function chips() {
-    var box = document.getElementById('chips');
-    var all = el('button', { type: 'button', class: 'chip all' }, 'All fields');
-    all.addEventListener('click', function () {
-      var anyOff = Object.keys(state.off).some(function (k) { return state.off[k]; });
-      data.fields.forEach(function (f) { state.off[f.key] = !anyOff; });
-      store('off', state.off); render();
-    });
-    box.appendChild(all);
-    data.fields.forEach(function (f) {
-      var n = data.conferences.filter(function (c) { return c.field === f.key; }).length;
-      var b = el('button', { type: 'button', class: 'chip', 'data-field': f.key, style: '--k:' + (dark ? f.dark : f.color), title: 'Click to show or hide; double-click to show only this field' }, f.label + ' · ' + n);
-      b.addEventListener('click', function () { state.off[f.key] = !state.off[f.key]; store('off', state.off); render(); });
-      b.addEventListener('dblclick', function () { data.fields.forEach(function (g) { state.off[g.key] = g.key !== f.key; }); store('off', state.off); render(); });
-      box.appendChild(b);
-    });
   }
 
   function ics() {
@@ -152,25 +113,23 @@
   function init(d) {
     data = d;
     d.fields.forEach(function (f) { fieldOf[f.key] = f; });
-    state.view = recall('view', 'months');
+    state.view = recall('view2', 'quarters');
     var hv = location.hash.slice(1);
-    if (['months', 'countries', 'list'].indexOf(hv) >= 0) state.view = hv;
-    if (['months', 'countries', 'list'].indexOf(state.view) < 0) state.view = 'months';
+    if (['quarters', 'continents'].indexOf(hv) >= 0) state.view = hv;
+    if (['quarters', 'continents'].indexOf(state.view) < 0) state.view = 'quarters';
     state.hideTba = recall('hideTba', false);
-    state.off = recall('off', {});
     var n = d.conferences.length, dated = d.conferences.filter(function (c) { return c.status !== 'tba'; }).length;
     var lede = document.getElementById('lede');
     lede.textContent = '';
     lede.appendChild(document.createTextNode('Dates and host cities of '));
     lede.appendChild(el('strong', null, n + ' conferences in ' + d.year));
     lede.appendChild(document.createTextNode(' across circuits, EDA, computer architecture and the main IEEE and ACM fields. ' + dated + ' have announced dates. Updated ' + d.updated + '.'));
-    chips();
     var hide = document.getElementById('hide-tba');
     hide.checked = state.hideTba;
     hide.addEventListener('change', function () { state.hideTba = hide.checked; store('hideTba', state.hideTba); render(); });
     document.getElementById('q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
     document.querySelectorAll('.seg-btn').forEach(function (b) {
-      b.addEventListener('click', function () { state.view = b.dataset.view; store('view', state.view); history.replaceState(null, '', '#' + state.view); render(); });
+      b.addEventListener('click', function () { state.view = b.dataset.view; store('view2', state.view); history.replaceState(null, '', '#' + state.view); render(); });
     });
     document.getElementById('ics').addEventListener('click', ics);
     render();

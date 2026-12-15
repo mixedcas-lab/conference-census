@@ -37,6 +37,20 @@ for ids, k in [
         CENSUS_FIELD[i.replace('_', ' ')] = k
 GROUP = {'sys': 'csys'}
 
+CONTINENTS = ['North America', 'Europe', 'Asia', 'Oceania', 'South America', 'Africa']
+CONTINENT_OF = {}
+for cont, names in [
+    ('North America', 'USA|Canada|Mexico|Panama'),
+    ('South America', 'Brazil|Chile|Argentina|Colombia|Peru'),
+    ('Europe', 'Greece|Italy|Germany|Ireland|France|Denmark|Spain|Finland|Norway|Austria|UK|Netherlands|Belgium|Switzerland|Sweden|Portugal|Poland|Czech Republic|Hungary|Turkey'),
+    ('Asia', 'Japan|China|Korea|Taiwan|Singapore|Thailand|India|Vietnam|Malaysia|Indonesia|UAE|Israel|Qatar'),
+    ('Oceania', 'Australia|New Zealand'),
+    ('Africa', 'Morocco|Tunisia|Egypt|South Africa|Rwanda|Kenya')]:
+    for n in names.split('|'):
+        CONTINENT_OF[n] = cont
+# venue not announced, but the host region is (e.g. "TBA (Europe)")
+TBA_HINTS = {'Europe': 'Europe', 'America': 'North America', 'Vancouver': 'North America'}
+
 NAMES = {
  'ISSCC': 'IEEE International Solid-State Circuits Conference',
  'CICC': 'IEEE Custom Integrated Circuits Conference',
@@ -192,11 +206,18 @@ def main():
             status = 'confirmed' if start else 'tba'
             src = r.get('source_url', '').strip()
             country = '' if (not city or 'TBA' in city.upper()) else re.sub(r'\s*\(.*?\)', '', city.split(',')[-1]).strip()
+            if country:
+                continent = CONTINENT_OF.get(country)
+                if not continent:
+                    raise SystemExit(f'{cid}: add {country!r} to CONTINENT_OF')
+            else:
+                continent = next((c for k, c in TBA_HINTS.items() if k in city), '')
             out.append({
                 'id': cid, 'name': NAMES.get(cid, ''), 'field': field,
                 'start': start, 'end': end, 'month': int(r['month']),
                 'venue': '' if city.upper() == 'TBA' else city,
                 'country': country,
+                'continent': continent,
                 'status': status,
                 'url': src if src.startswith('http') else '',
             })
@@ -207,6 +228,7 @@ def main():
     data = {
         'year': YEAR,
         'updated': dt.date.today().isoformat(),
+        'continents': CONTINENTS,
         'fields': [{'key': k, 'label': l, 'color': c, 'dark': d} for k, l, c, d in FIELDS],
         'conferences': out,
     }

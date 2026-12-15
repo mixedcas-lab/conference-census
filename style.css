@@ -122,3 +122,4 @@ tr.tba td { color: var(--muted); }
 
 .foot { color: var(--muted); font-size: 13px; padding-top: 8px; padding-bottom: 40px; }
 .foot p { margin: 6px 0; max-width: 90ch; }
+.months.quarters { grid-template-columns: repeat(auto-fill, minmax(min(520px, 100%), 1fr)); }
