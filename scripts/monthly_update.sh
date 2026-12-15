@@ -18,7 +18,7 @@ rm -f logs/changes.txt
 timeout 3600 claude -p "$(cat scripts/monthly_prompt.md)" \
   --model sonnet \
   --permission-mode acceptEdits \
-  --allowedTools "WebSearch" "WebFetch" "Read" "Edit" "Write" "Glob" "Grep" \
+  --allowedTools "WebSearch" "WebFetch" "Agent" "Read" "Edit" "Write" "Glob" "Grep" \
      "Bash($PY scripts/build_data.py)" "Bash(~/venvs/work/bin/python scripts/build_data.py)" \
   --disallowedTools "Bash(git:*)" \
   > logs/claude_last.txt 2>&1
@@ -49,6 +49,6 @@ else
   git -c user.name="mjseo" -c user.email="mjseo@uos.ac.kr" commit -qm "$msg" || { status fail "commit failed"; exit 1; }
   timeout 120 git push -q origin main || { status fail "git push failed"; exit 1; }
 fi
-n=$(grep -cv '^no changes$' logs/changes.txt 2>/dev/null || echo 0)
+n=$(grep -cv "^no changes$" logs/changes.txt 2>/dev/null || true); n=${n:-0}
 [ "$rc" -eq 0 ] && status ok "$n rows changed" || status fail "claude exit $rc ($n rows changed, pushed what validated)"
 echo "done: $(cat logs/last_run.json)"

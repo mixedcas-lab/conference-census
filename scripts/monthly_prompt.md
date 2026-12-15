@@ -1,5 +1,8 @@
 Monthly check of the Conference Census data. Follow CLAUDE.md in this folder. Work only inside this folder.
 
+How to read pages: search with WebSearch; to open an official page use WebFetch, and if WebFetch is not available use the Agent tool with subagent_type "web-fetch" (give it the URL and ask for the 2027 dates and city). Several web-fetch agents may run in parallel.
+Coverage is required: check EVERY `tba` row, and spot-check at least 15 confirmed rows. Do not stop early.
+
 Goal: bring `data/src/census.csv`, `ieee.csv`, `acm_ai.csv` and `extra.csv` up to date for the year in `YEAR` of `scripts/build_data.py`.
 
 1. For every row with status `tba` (empty start), search for the official page of that year's edition. If the official site or the organizing society now gives dates and/or the city, fill `start`, `end`, `month`, `city_country`, set status `confirmed`, and put the official URL in `source_url`. If only the city is official, fill the city and keep dates empty and status `tba`.
