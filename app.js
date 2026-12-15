@@ -49,7 +49,6 @@
     it.appendChild(idNode(c));
     it.appendChild(el('span', { class: 'd' }, c.status === 'tba' ? (showMonth ? MON[c.month - 1] + ' (TBA)' : 'Dates TBA') : dates(c)));
     it.appendChild(el('span', { class: 'v' }, venue(c)));
-    if (c.name !== c.id) it.appendChild(el('span', { class: 'nm' }, c.name));
     return it;
   }
 
