@@ -182,6 +182,7 @@ NAMES = {
  'SSCI': 'IEEE Symposium Series on Computational Intelligence',
  'SISC': 'IEEE Semiconductor Interface Specialists Conference',
  'ICEIC': 'International Conference on Electronics, Information, and Communication',
+ 'ICOS': 'International Conference on Semiconductors (Institute of Semiconductor Engineers, Korea)',
  'NEPCON Tokyo': 'NEPCON JAPAN Tokyo (electronics manufacturing and packaging show)',
  'NEPCON Osaka': 'NEPCON JAPAN Osaka',
  'NEPCON Autumn': 'NEPCON JAPAN Autumn (Makuhari Messe)',

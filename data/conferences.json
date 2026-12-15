@@ -117,6 +117,19 @@
    "url": "https://popl27.sigplan.org/"
   },
   {
+   "id": "ICOS",
+   "name": "International Conference on Semiconductors (Institute of Semiconductor Engineers, Korea)",
+   "field": "circ",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "month": 1,
+   "venue": "Phu Quoc, Vietnam",
+   "country": "Vietnam",
+   "continent": "Asia",
+   "status": "confirmed",
+   "url": "https://www.theise.org/?kboard_id=20&mod=document&uid=757"
+  },
+  {
    "id": "ICEIC",
    "name": "International Conference on Electronics, Information, and Communication",
    "field": "circ",
